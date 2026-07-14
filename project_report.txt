@@ -1,0 +1,37 @@
+--- Project Structure ---
+.
+./frontend
+./frontend/src
+./frontend/src/app
+./frontend/src/components
+./frontend/src/lib
+./frontend/src/store
+./backend
+./backend/app
+./backend/app/api_interface
+./backend/app/core_agent_engine
+./backend/app/tool_registry
+./backend/app/state_manager
+./backend/app/events
+./backend/app/core
+./backend/main.py
+./backend/requirements.txt
+./project_report.txt
+
+--- Git Status ---
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	project_report.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+--- Last 5 Commits ---
+987b74c Add orchestrator logic
+3e0f076 Fix: Add full directory structure including frontend and backend
+cc3d563 Initialize MeloFa project structure
+
+--- Current Branch ---
+* main
