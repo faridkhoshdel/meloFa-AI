@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        body { background-color: #09090b; color: #e4e4e7; font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="flex flex-col h-screen p-4">
+    <div id="chat-box" class="flex-1 overflow-y-auto space-y-4 mb-4"></div>
+    <div class="flex gap-2">
+        <input id="user-input" class="flex-1 bg-zinc-900 border border-zinc-800 p-3 rounded-xl focus:outline-none focus:border-zinc-500" placeholder="پیام خود را بنویسید...">
+        <button onclick="sendMessage()" class="bg-zinc-100 text-black px-6 py-2 rounded-xl font-bold">ارسال</button>
+    </div>
+
+    <script>
+        async function sendMessage() {
+            const input = document.getElementById('user-input');
+            const chatBox = document.getElementById('chat-box');
+            const message = input.value;
+            if(!message) return;
+
+            chatBox.innerHTML += `<div class="text-right"><span class="bg-zinc-800 p-3 rounded-lg inline-block">${message}</span></div>`;
+            input.value = '';
+
+            const response = await fetch('http://127.0.0.1:8000/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({message: message, thread_id: "web_demo"})
+            });
+            const data = await response.json();
+            chatBox.innerHTML += `<div class="text-left"><span class="bg-blue-900/30 p-3 rounded-lg inline-block">${marked.parse(data.response)}</span></div>`;
+        }
+    </script>
+</body>
+</html>

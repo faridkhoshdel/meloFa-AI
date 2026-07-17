@@ -1,0 +1,257 @@
+./venv/lib/python3.9/site-packages/langsmith/client.py:8477:        from langchain_openai import ChatOpenAI  # type: ignore
+./venv/lib/python3.9/site-packages/langsmith/client.py:8484:    openai = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langsmith/evaluation/_runner.py:271:        >>> from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langsmith/evaluation/_runner.py:291:        ...                 "llm": ChatOpenAI(model="gpt-4o"),
+./venv/lib/python3.9/site-packages/langsmith/evaluation/integrations/_langchain.py:51:        >>> from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langsmith/evaluation/integrations/_langchain.py:59:        ...         "llm": ChatOpenAI(model="gpt-4o"),
+./venv/lib/python3.9/site-packages/langsmith/wrappers/_openai.py:365:    chat_name: str = "ChatOpenAI",
+./venv/lib/python3.9/site-packages/langsmith/wrappers/_openai.py:381:            Defaults to "ChatOpenAI".
+./venv/lib/python3.9/site-packages/langsmith/wrappers/_openai.py:430:            chat_name = "AzureChatOpenAI"
+./venv/lib/python3.9/site-packages/langchain_core/load/mapping.py:236:    ("langchain", "chat_models", "openai", "ChatOpenAI"): (
+./venv/lib/python3.9/site-packages/langchain_core/load/mapping.py:240:        "ChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain_core/load/mapping.py:254:    ("langchain", "chat_models", "azure_openai", "AzureChatOpenAI"): (
+./venv/lib/python3.9/site-packages/langchain_core/load/mapping.py:258:        "AzureChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain_core/messages/utils.py:838:                token_counter=ChatOpenAI(model="gpt-4o"),
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2696:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2698:            model = ChatOpenAI(max_tokens=20).configurable_fields(
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2763:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2770:                openai=ChatOpenAI(),
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2776:            # uses ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2947:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:2955:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:3766:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:3768:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:4290:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:4294:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:5459:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:5464:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:6001:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/base.py:6003:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:335:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:337:            model = ChatOpenAI(temperature=0).configurable_fields(
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:363:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:497:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:512:            chain = prompt | ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:530:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/configurable.py:543:            chain = prompt | ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:57:            from langchain_core.chat_models.openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:61:                [ChatOpenAI(model="gpt-3.5-turbo-0125")]
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:63:            # Will usually use ChatAnthropic, but fallback to ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:600:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:603:                gpt_4o = ChatOpenAI(model="gpt-4o")
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:610:                # .bind_tools() is called on both ChatOpenAI and ChatAnthropic
+./venv/lib/python3.9/site-packages/langchain_core/runnables/fallbacks.py:615:                    runnable=RunnableBinding(bound=ChatOpenAI(...), kwargs={"tools": [...]}),
+./venv/lib/python3.9/site-packages/langchain_core/runnables/history.py:82:        from langchain_openai.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/retry.py:105:            from langchain_core.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_core/runnables/retry.py:109:            model = ChatOpenAI(temperature=0.5)
+./venv/lib/python3.9/site-packages/langchain_core/utils/function_calling.py:687:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langgraph/prebuilt/chat_agent_executor.py:289:            - **Static model**: A chat model instance (e.g., `ChatOpenAI()`) or
+./venv/lib/python3.9/site-packages/langgraph/prebuilt/chat_agent_executor.py:312:            gpt4_model = ChatOpenAI(model="gpt-4")
+./venv/lib/python3.9/site-packages/langgraph/prebuilt/chat_agent_executor.py:313:            gpt35_model = ChatOpenAI(model="gpt-3.5-turbo")
+./venv/lib/python3.9/site-packages/langgraph/prebuilt/chat_agent_executor.py:315:            def select_model(state: AgentState, runtime: Runtime[ModelContext]) -> ChatOpenAI:
+./venv/lib/python3.9/site-packages/langchain_openai-0.3.35.dist-info/METADATA:34:from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai-0.3.35.dist-info/METADATA:40:from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai-0.3.35.dist-info/METADATA:43:For a more detailed walkthrough of the `Azure` wrapper, see [AzureChatOpenAI](https://python.langchain.com/docs/integrations/chat/azure_chat_openai)
+./venv/lib/python3.9/site-packages/langchain_openai/__init__.py:3:from langchain_openai.chat_models import AzureChatOpenAI, ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/__init__.py:9:    "AzureChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain_openai/__init__.py:12:    "ChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/__init__.py:3:from langchain_openai.chat_models.azure import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/__init__.py:4:from langchain_openai.chat_models.base import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/__init__.py:6:__all__ = ["AzureChatOpenAI", "ChatOpenAI"]
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/_client_utils.py:4:for each instance of ChatOpenAI.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/_compat.py:3:ChatOpenAI v0.3 stores reasoning and tool outputs in AIMessage.additional_kwargs:
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/_compat.py:31:reasoning items), ChatOpenAI now stores these items in the content sequence:
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/_compat.py:59:old and new formats. The functions are used internally by ChatOpenAI.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/_compat.py:147:    # Only update ChatOpenAI v0.3 AIMessages
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:20:from langchain_openai.chat_models.base import BaseChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:34:class AzureChatOpenAI(BaseChatOpenAI):
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:84:            from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:86:            llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:108:            from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:111:            AzureChatOpenAI(..., logprobs=True).invoke(...)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:119:            AzureChatOpenAI(...).invoke(..., logprobs=True)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:317:        See ``AzureChatOpenAI.with_structured_output()`` for more.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:566:    :meth:`~langchain_openai.chat_models.azure.AzureChatOpenAI.with_structured_output`.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:984:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:997:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1017:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1030:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1050:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1061:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1083:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1095:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1112:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1127:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1146:                from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/azure.py:1153:                llm = AzureChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:444:class BaseChatOpenAI(BaseChatModel):
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:609:    in :meth:`~langchain_openai.chat_models.base.ChatOpenAI.with_structured_output`.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:659:        llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:673:        llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:1644:        alternative="langchain_openai.chat_models.base.ChatOpenAI.bind_tools",
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:1738:                :meth:`~langchain_openai.chat_models.base.ChatOpenAI.bind`.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2090:class ChatOpenAI(BaseChatOpenAI):  # type: ignore[override]
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2142:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2144:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2163:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2166:                ChatOpenAI(..., frequency_penalty=0.2).invoke(...)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2174:                ChatOpenAI(...).invoke(..., frequency_penalty=0.2)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2367:        See ``ChatOpenAI.bind_tools()`` method for more.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2384:                llm = ChatOpenAI(model="...", output_version="responses/v1")
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2392:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2394:            llm = ChatOpenAI(model="gpt-4.1-mini", output_version="responses/v1")
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2435:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2437:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2463:        You can also initialize ChatOpenAI with :attr:`use_previous_response_id`.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2470:            llm = ChatOpenAI(model="gpt-4.1-mini", use_previous_response_id=True)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2483:                llm = ChatOpenAI(model="...", output_version="responses/v1")
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2491:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2498:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2547:        See ``ChatOpenAI.with_structured_output()`` for more.
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2615:        useful when incorporating ``ChatOpenAI`` into LCEL chains-- or when using
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2621:            llm = ChatOpenAI(model="gpt-4o", stream_usage=True)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2718:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2720:            llm = ChatOpenAI(model="o4-mini", service_tier="flex")
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2728:        ``ChatOpenAI`` can be used with OpenAI-compatible APIs like `LM Studio <https://lmstudio.ai/>`__,
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2737:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2739:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2753:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2773:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2792:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:2818:            llm = ChatOpenAI(model="gpt-4o-mini")
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3075:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3088:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3106:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3119:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3137:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3148:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3170:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3182:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3197:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3212:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3227:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3234:                llm = ChatOpenAI(model="gpt-4o", temperature=0)
+./venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py:3578:                            "via the LangChain ChatOpenAI client. Please "
+./venv/lib/python3.9/site-packages/langchain_openai/tools/custom_tool.py:42:        llm = ChatOpenAI(model="gpt-5", output_version="responses/v1")
+./venv/lib/python3.9/site-packages/langchain_openai/tools/custom_tool.py:58:        from langchain_openai import ChatOpenAI, custom_tool
+./venv/lib/python3.9/site-packages/langchain_openai/tools/custom_tool.py:83:        llm = ChatOpenAI(model="gpt-5", output_version="responses/v1")
+./venv/lib/python3.9/site-packages/langchain/agents/agent_toolkits/conversational_retrieval/openai_functions.py:40:        llm: The language model to use, should be ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/agents/agent_toolkits/vectorstore/base.py:56:            from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+./venv/lib/python3.9/site-packages/langchain/agents/agent_toolkits/vectorstore/base.py:59:            llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/agents/agent_toolkits/vectorstore/base.py:154:            from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+./venv/lib/python3.9/site-packages/langchain/agents/agent_toolkits/vectorstore/base.py:157:            llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/agents/json_chat/base.py:57:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/agents/json_chat/base.py:61:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/agents/openai_functions_agent/base.py:43:        llm: This should be an instance of ChatOpenAI, specifically a model
+./venv/lib/python3.9/site-packages/langchain/agents/openai_functions_agent/base.py:315:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/agents/openai_functions_agent/base.py:320:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/agents/openai_functions_multi_agent/base.py:111:        llm: This should be an instance of ChatOpenAI, specifically a model
+./venv/lib/python3.9/site-packages/langchain/agents/openai_tools/base.py:44:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/agents/openai_tools/base.py:48:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/agents/structured_chat/base.py:196:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/agents/structured_chat/base.py:200:            model = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/api/base.py:111:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/api/base.py:147:            llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/combine_documents/stuff.py:62:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/combine_documents/stuff.py:70:            llm = ChatOpenAI(model="gpt-3.5-turbo")
+./venv/lib/python3.9/site-packages/langchain/chains/constitutional_ai/base.py:55:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/constitutional_ai/base.py:59:            llm = ChatOpenAI(model="gpt-4o-mini")
+./venv/lib/python3.9/site-packages/langchain/chains/conversation/base.py:39:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/conversation/base.py:51:            llm = ChatOpenAI(model="gpt-3.5-turbo-0125")
+./venv/lib/python3.9/site-packages/langchain/chains/conversation/base.py:66:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/conversation/base.py:89:            llm = ChatOpenAI(model="gpt-3.5-turbo-0125")
+./venv/lib/python3.9/site-packages/langchain/chains/conversational_retrieval/base.py:278:        from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/conversational_retrieval/base.py:282:        llm = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:267:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:275:        # Preserve supplied llm instead of always creating a new ChatOpenAI.
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:276:        # Enforce ChatOpenAI requirement (token logprobs needed for FLARE).
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:278:            llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:284:            if not isinstance(llm, ChatOpenAI):
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:286:                    f"FlareChain.from_llm requires ChatOpenAI; got "
+./venv/lib/python3.9/site-packages/langchain/chains/flare/base.py:292:                    "Provided ChatOpenAI instance must be constructed with "
+./venv/lib/python3.9/site-packages/langchain/chains/history_aware_retriever.py:37:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/history_aware_retriever.py:42:            llm = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/llm_math/base.py:60:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/llm_math/base.py:87:            llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/base.py:92:                from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/base.py:114:                llm = ChatOpenAI(model="gpt-4", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/base.py:150:    alternative="ChatOpenAI.with_structured_output",
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/base.py:186:                from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/base.py:198:                llm = ChatOpenAI(model="gpt-3.5-turbo-0613", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/citation_fuzzy_match.py:85:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/citation_fuzzy_match.py:87:            llm = ChatOpenAI(model="gpt-4o-mini")
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/openapi.py:286:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/openapi.py:333:            llm = ChatOpenAI(model="gpt-4o-mini", temperature=0).bind_tools(tools)
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/openapi.py:353:            `ChatOpenAI(model="gpt-3.5-turbo-0613")`.
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/openapi.py:395:            "from langchain_openai import ChatOpenAI\n"
+./venv/lib/python3.9/site-packages/langchain/chains/openai_functions/openapi.py:396:            "llm = ChatOpenAI()\n"
+./venv/lib/python3.9/site-packages/langchain/chains/qa_generation/base.py:51:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/qa_generation/base.py:54:            llm = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/retrieval.py:42:            from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/retrieval.py:48:            llm = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/retrieval_qa/base.py:237:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/retrieval_qa/base.py:241:            llm = ChatOpenAI()
+./venv/lib/python3.9/site-packages/langchain/chains/router/llm_router.py:50:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/router/llm_router.py:52:            llm = ChatOpenAI(model="gpt-4o-mini")
+./venv/lib/python3.9/site-packages/langchain/chains/router/multi_prompt.py:44:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/router/multi_prompt.py:48:            llm = ChatOpenAI(model="gpt-4o-mini")
+./venv/lib/python3.9/site-packages/langchain/chains/router/multi_retrieval_qa.py:116:                    "from langchain_openai import ChatOpenAI\n"
+./venv/lib/python3.9/site-packages/langchain/chains/router/multi_retrieval_qa.py:117:                    "llm = ChatOpenAI()"
+./venv/lib/python3.9/site-packages/langchain/chains/sql_database/query.py:76:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/sql_database/query.py:81:            llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:111:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:131:                llm = ChatOpenAI(model="gpt-4", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:243:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:254:                llm = ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:277:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:307:                llm = ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:324:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:334:                llm = ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:345:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:356:                llm = ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:371:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chains/structured_output/base.py:382:                llm = ChatOpenAI(model="gpt-3.5-turbo-0125", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:11:    BaseLanguageModel --> BaseChatModel --> <name>  # Examples: ChatOpenAI, ChatGooglePalm
+./venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:47:    "AzureChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:64:    "ChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:74:    "PromptLayerChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/chat_models/azure_openai.py:6:    from langchain_community.chat_models.azure_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chat_models/azure_openai.py:11:DEPRECATED_LOOKUP = {"AzureChatOpenAI": "langchain_community.chat_models.azure_openai"}
+./venv/lib/python3.9/site-packages/langchain/chat_models/azure_openai.py:22:    "AzureChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/chat_models/base.py:354:        from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chat_models/base.py:356:        return ChatOpenAI(model=model, **kwargs)
+./venv/lib/python3.9/site-packages/langchain/chat_models/base.py:364:        from langchain_openai import AzureChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chat_models/base.py:366:        return AzureChatOpenAI(model=model, **kwargs)
+./venv/lib/python3.9/site-packages/langchain/chat_models/openai.py:6:    from langchain_community.chat_models.openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chat_models/openai.py:11:DEPRECATED_LOOKUP = {"ChatOpenAI": "langchain_community.chat_models.openai"}
+./venv/lib/python3.9/site-packages/langchain/chat_models/openai.py:22:    "ChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/chat_models/promptlayer_openai.py:6:    from langchain_community.chat_models.promptlayer_openai import PromptLayerChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/chat_models/promptlayer_openai.py:12:    "PromptLayerChatOpenAI": "langchain_community.chat_models.promptlayer_openai",
+./venv/lib/python3.9/site-packages/langchain/chat_models/promptlayer_openai.py:24:    "PromptLayerChatOpenAI",
+./venv/lib/python3.9/site-packages/langchain/evaluation/agents/trajectory_eval_chain.py:111:        from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/agents/trajectory_eval_chain.py:120:        llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/evaluation/comparison/__init__.py:9:    >>> from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/comparison/__init__.py:11:    >>> llm = ChatOpenAI(temperature=0)
+./venv/lib/python3.9/site-packages/langchain/evaluation/comparison/eval_chain.py:166:        >>> from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/comparison/eval_chain.py:168:        >>> llm = ChatOpenAI(
+./venv/lib/python3.9/site-packages/langchain/evaluation/criteria/eval_chain.py:210:    >>> from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/criteria/eval_chain.py:212:    >>> llm = ChatOpenAI(model="gpt-4", temperature=0)
+./venv/lib/python3.9/site-packages/langchain/evaluation/loading.py:141:                from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/loading.py:145:                        ChatOpenAI,
+./venv/lib/python3.9/site-packages/langchain/evaluation/loading.py:157:            llm = llm or ChatOpenAI(model="gpt-4", seed=42, temperature=0)
+./venv/lib/python3.9/site-packages/langchain/evaluation/loading.py:186:        ChatOpenAI gpt-4 model will be used.
+./venv/lib/python3.9/site-packages/langchain/evaluation/scoring/__init__.py:8:    >>> from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/scoring/__init__.py:10:    >>> llm = ChatOpenAI(temperature=0, model_name="gpt-4")
+./venv/lib/python3.9/site-packages/langchain/evaluation/scoring/eval_chain.py:157:        >>> from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/evaluation/scoring/eval_chain.py:159:        >>> llm = ChatOpenAI(temperature=0, model_name="gpt-4")
+./venv/lib/python3.9/site-packages/langchain/retrievers/document_compressors/listwise_rerank.py:57:            from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/retrievers/document_compressors/listwise_rerank.py:68:                llm=ChatOpenAI(model="gpt-3.5-turbo"), top_n=3
+./venv/lib/python3.9/site-packages/langchain/runnables/openai_functions.py:13:    """A function description for ChatOpenAI."""
+./venv/lib/python3.9/site-packages/langchain/smith/__init__.py:18:    from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/smith/__init__.py:26:        llm = ChatOpenAI(temperature=0)
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/__init__.py:14:    from langchain_community.chat_models import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/__init__.py:20:        llm = ChatOpenAI(temperature=0)
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/runner_utils.py:1398:        from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/runner_utils.py:1405:            llm = ChatOpenAI(temperature=0)
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/runner_utils.py:1576:        from langchain_openai import ChatOpenAI
+./venv/lib/python3.9/site-packages/langchain/smith/evaluation/runner_utils.py:1583:            llm = ChatOpenAI(temperature=0)
