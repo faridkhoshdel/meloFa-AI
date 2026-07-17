@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware  # اصلاح: اضافه شد
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 import os
 from langchain_openai import ChatOpenAI
@@ -56,3 +57,14 @@ async def chat(request: ChatRequest):
         return {"response": response}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+    
+    from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
+
+# این بخش باید در انتهای فایل و بعد از تمام route های API باشد
+# مسیر build در پروژه Vite معمولاً dist است
+app.mount("/", StaticFiles(directory="frontend/dist", html=True), name="static")
+
+@app.get("/{full_path:path}")
+async def catch_all(full_path: str):
+    return FileResponse("frontend/dist/index.html")
