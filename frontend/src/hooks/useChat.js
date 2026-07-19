@@ -1,8 +1,18 @@
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useRef, useState, useEffect } from "react";
 import { sendMessage, ApiError } from "../lib/api";
 
 let idCounter = 0;
 const nextId = () => `m_${Date.now()}_${idCounter++}`;
+
+// تابع کمکی برای دریافت یا ساخت Thread ID یکتا در مرورگر کاربر
+function getOrCreateThreadId() {
+  let threadId = localStorage.getItem("melofa_thread_id");
+  if (!threadId) {
+    threadId = `web_session_${Date.now()}_${Math.random().toString(36).substring(2, 9)}`;
+    localStorage.setItem("melofa_thread_id", threadId);
+  }
+  return threadId;
+}
 
 export function useChat() {
   const [messages, setMessages] = useState([
@@ -17,8 +27,8 @@ export function useChat() {
   const [error, setError] = useState(null);
   const abortRef = useRef(null);
 
-  // تولید یک شناسه نشست یکتا برای فعال‌سازی حافظه دیتابیس در بک‌اند
-  const sessionThreadId = useRef(`web_session_${Date.now()}`);
+  // استفاده از شناسه یکتا از localStorage
+  const sessionThreadId = useRef(getOrCreateThreadId());
 
   const send = useCallback(
     async (text) => {
@@ -41,10 +51,7 @@ export function useChat() {
       abortRef.current = controller;
 
       try {
-        // ارسال پیام به همراه thread_id و بدون تاریخچه‌ی اضافی
         const data = await sendMessage(trimmed, sessionThreadId.current, controller.signal);
-        
-        // استخراج متن دقیقاً از کلیدی که FastAPI برمی‌گرداند
         const replyText = data?.response ?? "";
 
         setMessages((prev) => [
@@ -75,7 +82,7 @@ export function useChat() {
         abortRef.current = null;
       }
     },
-    [messages, isSending]
+    [isSending]
   );
 
   const cancel = useCallback(() => {

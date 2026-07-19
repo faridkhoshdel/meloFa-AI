@@ -19,13 +19,16 @@ export async function sendMessage(message, threadId = "web_user_default", signal
   let response;
   try {
     response = await fetch(`${API_BASE_URL}/chat`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      // ساختار دیتا دقیقاً با مدل ChatRequest در بک‌اند هماهنگ شد
-      body: JSON.stringify({ 
-          message: message, 
-          thread_id: threadId,
-          project_name: "MeloFa"
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        // دور زدن صفحه هشدار ngrok برای اتصالات موبایل و کاربران خارجی
+        'ngrok-skip-browser-warning': 'true'
+      },
+      body: JSON.stringify({
+        message: message, 
+        thread_id: threadId,
+        project_name: "MeloFa"
       }),
       signal,
     });
